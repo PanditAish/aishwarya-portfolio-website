@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;        
+  padding: 0;
+  overflow-x: hidden; 
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: black;
+  color: white;
+ 
+}
+
+.slick-slide > div {
+  margin: 0 15px;
+}
+
+.bg-tech {
+  position: relative;
+  overflow: hidden;
+}
+
+.bg-tech::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("/src/Assets/Images/wavylines.png"); 
+  background-size: cover;
+  background-position: center;
+  opacity: 0.4; 
+  z-index: 0;
+}
+
+.bg-tech > * {
+  position: relative;
+  z-index: 1;
+}
+

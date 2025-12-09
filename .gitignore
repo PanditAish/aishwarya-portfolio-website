@@ -1,0 +1,48 @@
+# Node modules
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment files
+.env
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Editor directories
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Cache
+.cache/
+.npm/
+.pnp/
+.pnp.js
+
+# Tailwind / PostCSS cache
+*.css.map
+*.postcssrc
+
+# TypeScript build info (if using TS)
+*.tsbuildinfo
+
+# ESLint cache
+.eslintcache
+
+# Temporary files
+*.swp
+*.tmp
+
+# Local preview tools or frameworks
+.sass-cache/
